@@ -1,3 +1,5 @@
+
+
 Main function for this feature is:
 GetImageCategoryFromImageFile:   
 ![image](https://user-images.githubusercontent.com/8192020/213403079-bc2940bb-2b33-44e5-b5d9-dcbd02e2940b.png)   
